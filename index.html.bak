@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <title>CodeMaster Academy - Coding Course Program</title>
+     <meta charset="UTF-8"/>
+     <meta name="viewport" content="width=device-width,initial-scale=1" />
+	 <link rel="stylesheet" href="stylesheet.css">
+	 <link href="https://fonts.googleapis.com/css2?family=Electrolize&family=Geo:ital@0;1&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Share+Tech&family=Smooch+Sans:wght@100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+     <header>
+	     <a href=""><img id="header-logo" src="media/logo.png" alt="CodeMaster Academy Logo"></a>
+		 <nav id="navbar">
+		     <ul>
+			     <li><a href="#instructor-info-section" class="navbar-link">Meet the Instructor</a></li>
+				 <li><a href="#course-curriculum-section" class="navbar-link">Check the Curriculum</a></li>
+				 <li><a href="#join-form" class="navbar-link">Join Us</a></li>
+			 </ul>
+		 </nav>
+	 </header>
+	 
+	 <main>
+	     <!--COURSE INTRO-->
+		 <section id="course-intro">
+		     <div id="course-title-box">
+		         <h1>NEBULA.js<h1>
+				 <p id="course-subtitle">From Zero to Full-Stack Orbit</p>
+			 </div>
+			 
+			 <div id="course-description-box">
+			     <p id="course-description">Nebula.js is a <span class="highlight-text">12-week immersive program</span> designed to launch you from curious beginner to <span class="highlight-text">
+			     confident full-stack developer</span>. Centered around modern JavaScript, React, and scalable backend systems, this <span class="highlight-text">project-driven course</span>
+			     focuses on real-world problem solving, industry best practices, and portfolio-ready applications. Whether you’re starting from scratch or bridging knowledge gaps,
+			     you’ll gain the technical skills, developer mindset, and career momentum needed to thrive in tech. <br><br><span class="highlight-text-2">Write your first line of code today and let’s build your
+			     future, one commit at a time!</span></p>
+			 </div>
+		 </section>
+		 
+		 <!--INSTRUCTOR INFO-->
+		 <section id="instructor-info-section">
+			 <img src="media/julia-ross-photo.jpg" id="instructor-photo" alt="julia ross photo" class="instructor-info-grid-item" style="grid-area: instructor-photo">
+			 
+			 <div class="instructor-info-grid-item" style="grid-area: meet-instructor">
+			     <h2>Meet the Instructor</h2>
+			     <p id="instructor-name">Julia Ross</p>
+				 <p id="instructor-socials"><a href="">Linkedin</a><a href="">website</a><a href="">Instagram</a></p>
+			     <p id="instructor-bio">Professor Ross brings over 12 years of full-stack development experience to CodeMaster Academy. Before transitioning into education, she
+				 architected scalable web applications for global enterprises and led engineering teams at two high-growth tech startups. Known for her hands-on, project-driven
+				 teaching style, Julia specializes in breaking down complex concepts into clear, actionable steps. She’s personally mentored more than 5,000 students into their
+				 first developer roles and believes that anyone with curiosity and persistence can become a confident coder.</p>
+			 </div>
+			 
+			 <div class="instructor-info-grid-item" style="grid-area: grid-quote">
+			     <blockquote>
+				     "You don’t learn to code to memorize syntax—you learn to code to solve problems, tell stories, and build the future. Every error message is just a roadmap
+					 to your next breakthrough."
+				 </blockquote>
+			 </div>
+		 </section>
+		 
+		 <!--CURRICULUM-->
+		 <section id="course-curriculum-section">
+		     <h2>Explore our Curriculum</h2>
+		     <table id="curriculum-table">
+				 <tr>
+				     <td class="lesson-number">01</td>
+					 <td class="lesson-topic">Introduction to Programming</td>
+					 <td class="lesson-duration">45 min</td>
+				 </tr>
+				 
+				 <tr>
+				     <td class="lesson-number">02</td>
+					 <td class="lesson-topic">Variables & Data Types</td>
+					 <td class="lesson-duration">60 min</td>
+				 </tr>
+				 
+				 <tr>
+				     <td class="lesson-number">03</td>
+					 <td class="lesson-topic">Control Flow: If/Else Statements</td>
+					 <td class="lesson-duration">50 min</td>
+				 </tr>
+				 
+				 <tr>
+				     <td class="lesson-number">04</td>
+					 <td class="lesson-topic">Loops: For & While</td>
+					 <td class="lesson-duration">55 min</td>
+				 </tr>
+				 
+				 <tr>
+				     <td class="lesson-number">05</td>
+					 <td class="lesson-topic">Functions & Scope</td>
+					 <td class="lesson-duration">70 min</td>
+				 </tr>
+				 
+				 <tr>
+				     <td class="lesson-number">06</td>
+					 <td class="lesson-topic">Arrays & Lists</td>
+					 <td class="lesson-duration">65 min</td>
+				 </tr>
+				 
+				 <tr>
+				     <td class="lesson-number">07</td>
+					 <td class="lesson-topic">Objects & Dictionaries</td>
+					 <td class="lesson-duration">60 min</td>
+				 </tr>
+				 
+				 <tr>
+				     <td class="lesson-number">08</td>
+					 <td class="lesson-topic">Error Handling & Debugging</td>
+					 <td class="lesson-duration">50 min</td>
+				 </tr>
+				 
+				 <tr>
+				     <td class="lesson-number">09</td>
+					 <td class="lesson-topic">Introduction to HTML & CSS</td>
+					 <td class="lesson-duration">75 min</td>
+				 </tr>
+				 
+				 <tr>
+				     <td class="lesson-number">10</td>
+					 <td class="lesson-topic">JavaScript DOM Manipulation</td>
+					 <td class="lesson-duration">80 min</td>
+				 </tr>
+				 
+				 <tr>
+				     <td class="lesson-number">11</td>
+					 <td class="lesson-topic">Working with APIs</td>
+					 <td class="lesson-duration">90 min</td>
+				 </tr>
+				 
+				 <tr>
+				     <td class="lesson-number">12</td>
+					 <td class="lesson-topic">Final Project: Build a To-Do App</td>
+					 <td class="lesson-duration">120 min</td>
+				 </tr>
+				 
+			 </table>
+		 </section>
+		 
+		 <!--FORM-->
+		 <section id="join-form">
+		     <h2>Join our Program</h2>
+		     <form>
+			     <div class="form-input">
+			     <label for="name">NAME</label>
+				 <input class="input-text" type="text" id="name" name="name" placeholder="e.g.: John Doe">
+				 </div>
+				 
+				 <div class="form-input">
+				 <label for="email">EMAIL</label>
+				 <input class="input-text" type="email" id="email" name="email" placeholder="e.g.: johndoe13@email.com">
+				 </div>
+				 
+				 <div class="form-input what-level">
+				 <p>What's your experience level?</p>
+				 <div class="radio-button-bundle">
+				     <div class="level-radio-button">
+				     <input class="radio-input" id="beginner" type="radio" name="experience" value="beginner">
+				     <label for="beginner">Beginner</label>
+					 <ul class="radio-button-description">
+					     <li>No prior coding experience.</li>
+						 <li>Perfect for starting from scratch.</li>
+					 </ul>
+				     </div>
+				 
+				     <div class="level-radio-button">
+				     <input class="radio-input" id="intermediate" type="radio" name="experience" value="intermediate">
+				     <label for="intermediate">Intermediate</label>
+					 <ul class="radio-button-description">
+					     <li>Some coding knowledge.</li>
+						 <li>Comfortable with basic syntax and logic.</li>
+					 </ul>
+				     </div>
+				 
+				     <div class="level-radio-button">
+				     <input class="radio-input" id="advanced" type="radio" name="experience" value="advanced">
+				     <label for="advanced">Advanced</label>
+					 <ul class="radio-button-description">
+					     <li>Experienced developer.</li> 
+						 <li>Ready for complex architectures and optimization.</li>
+					 </ul>
+				     </div>
+				 </div>
+				 </div>
+				 
+				 <div class="form-input choose-plan">
+				 <p>Choose your plan</p>
+				 <div class="radio-button-bundle">
+				     <div class="level-radio-button plan-radio-button">
+				     <input class="radio-input" id="weekly" type="radio" name="plan" value="weekly">
+				     <label for="weekly">Weekly</label>
+					 <p class="price">$12.50/week</p>
+					 <ul class="radio-button-description">
+					     <li>Maximum flexibility.</li>
+						 <li>Low weekly installments aligned with your paycheck cycle.</li>
+						 <li>No large upfront commitment.</li>
+					 </ul>
+				     </div>
+					 
+				     <div class="level-radio-button plan-radio-button">
+				     <input class="radio-input" id="monthly" type="radio" name="plan" value="monthly">
+				     <label for="monthly">Monthly</label>
+					 <p class="price">$50/month</p>
+					 <ul class="radio-button-description">
+					     <li>Spread the cost over 3 months.</li>
+						 <li>Manageable payments to fit your monthly budget.</li>
+					 </ul>
+				     </div>
+				 
+				     <div class="level-radio-button plan-radio-button">
+				     <input class="radio-input" id="one-time" type="radio" name="plan" value="one-time">
+				     <label for="one-time">One-Time Payment</label>
+					 <p class="price">$150</p>
+					 <ul class="radio-button-description">
+					     <li>One secure payment</li>
+ 						 </li>immediate access</li>
+					 </ul>
+				     </div>
+				 </div>
+				 </div>
+				 
+				 <div class="submit-section">
+				     <p class="submit-info">Upon submission, a confirmation email containing your billing information and personal enrollment code will be sent to the address
+				     provided above.</p>
+				     <button type="submit">Enroll Now</button>
+					 <div class="i-agree">
+				         <input type="checkbox" id="agree" name="agree" value="agree">
+				         <label for="agree"> I agree to the <a href="">Terms & Conditions</a> and acknowledge the <a href="">Privacy Policy</a> of CodeMaster Academy. </label>
+					 </div>
+				 </div>
+			 </form>
+		 </section>
+	 </main>
+	 <footer>
+	     <p>&copy; 2026 CodeMaster Academy. All rights reserved.</p>
+	 </footer>
+</body>
+
+</html>

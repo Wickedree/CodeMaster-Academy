@@ -1,0 +1,484 @@
+* {
+	 margin: 0;
+	 padding: 0;
+	 box-sizing: border-box;
+}
+
+:root {
+	 --dark-blue: #00072d;
+	 --white: #f5f5f5;
+	 --: #051650
+	 --: #0a2472
+	 --: #123499
+}
+
+
+body {
+	background-color: var(--dark-blue);
+}
+
+@media only screen and (max-width: 425px) {
+	#course-title-box {
+	     width: 90%;
+		 margin-top: -40px;
+     }
+	 h1 {
+		 /*font-size: 20px;*/
+	 }
+}
+
+h1 {
+	 color: #f5f5f5;
+	 font-family: "Quantico", sans-serif;
+     font-weight: 700;
+	 text-align: center;
+	 font-size: clamp(28px, 6vw, 64px);
+	 /*line-height: 60px;*/
+	 /*font-size: 65px;*/
+	 /*padding: 0 2em;*/
+}
+
+h2 {
+	 color: var(--white);
+	 font-family: "Quantico", sans-serif;
+     font-weight: 700;
+}
+
+.highlight-text {
+	 font-family: "Smooch Sans", sans-serif;
+	 font-size: 18px;
+	 color: #75A8EB;
+}
+
+.highlight-text-2 {
+	  font-style: italic;
+	 font-family: "Share Tech", sans-serif;
+	  font-size: 16px;
+}
+
+
+
+
+/* HEADER */
+
+header {
+	 display: flex;
+	 align-items: center;
+	 padding: 1em;
+	 justify-content: space-between;
+}
+
+#header-logo {
+	 width: 110px;
+}
+
+#navbar {
+	 display: inline-block;
+}
+
+@media only screen and (max-width: 590px) {
+	 #navbar ul li:not(:last-child) {
+	 display: none;
+     }
+	 #navbar ul li:last-child {
+		 background-color: #75A8EB;
+		 border-radius: 3.5px;
+		 padding: 0.5em;
+	     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+	 }
+	 #navbar ul li:last-child:hover {
+		 background-color: var(--white);
+	 }
+}
+
+#navbar ul li {
+	 display: inline-block;
+	 list-style-type: none;
+	 font-family: "Smooch Sans", sans-serif;
+	 letter-spacing: 2px;
+	 padding: 0 10px;
+	 font-size: 18px;
+}
+
+#navbar ul li:not(:last-child) {
+	 border-right: 1px solid var(--white);
+}
+
+.navbar-link {
+	 text-decoration: none;
+	 color: var(--white);
+}
+
+.navbar-link:hover {
+	 color: #75A8EB;
+}
+
+
+/* COURSE INFO */
+
+#course-intro {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 3em;
+	align-items: center;
+	margin: 40px auto 100px auto;
+	width: 90%;
+	padding: 7em 3em;
+	background-image: linear-gradient(to bottom, #00072D 50%, #1e213e);
+	border-radius: 10px;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+#course-subtitle {
+	 color: #123499;
+	 text-align: center;
+	 margin-top: 0;
+	 font-family: "Smooch Sans", sans-serif;
+	 font-size: 0.6em;
+	 font-weight: 400;
+	 font-style: italic;
+}
+
+#course-description-box {
+	flex: 0 1 34em;
+}
+
+#course-description {
+	 font-family: "Share Tech", sans-serif;
+	 color: var(--white);
+	 font-size: 18px;
+	 text-align: justify;
+     text-justify: inter-word;
+}
+
+
+/* INSTRUCTOR INFO */
+#instructor-info-section {
+	 display: grid;
+	 grid-template-columns: repeat(2, 1fr);
+	 grid-template-rows:  auto;
+	 grid-template-areas: "instructor-photo meet-instructor"
+	                      "grid-quote grid-quote";
+	 width: 70%;
+	 margin: 2em auto;
+	 text-align: center;
+	 row-gap: 2em;
+	 column-gap: 4em;
+	 justify-items: center;
+}
+
+@media only screen and (max-width: 1000px) {
+	 #instructor-info-section {
+		 width: 80%;
+		 margin: 2em auto;
+		 grid-template-columns: 1fr;
+		 grid-template-areas: "instructor-photo" "meet-instructor" "grid-quote";
+	 }
+}
+
+#instructor-photo {
+	 width: 400px;
+	 border-radius: 10px;
+}
+
+@media only screen and (max-width: 425px) {
+	 #instructor-photo {
+	 width: 80%;
+	 border-radius: 10px;
+}
+}
+
+#instructor-name {
+	 color: #123499;
+	 font-family: "Smooch Sans", sans-serif;
+	 font-size: 50px;
+	 font-weight: 400;
+}
+
+#instructor-socials a {
+	 font-family: "Smooch Sans", sans-serif;
+	 padding: 0 10px;
+	 font-size: 20px;
+	 text-decoration: none;
+	 color: #f5f5f5;
+}
+
+ #instructor-socials a:not(:last-child) {
+     border-right: 1px solid #f5f5f5;
+ }
+
+#instructor-socials a:hover {
+     color: #75A8EB;
+}
+
+#instructor-bio {
+	 font-family: "Share Tech", sans-serif;
+	 color: #f5f5f5;
+	 font-size: 0.95rem;
+	 text-align: justify;
+     text-justify: inter-word;
+	 margin-top: 1em;
+}
+
+blockquote {
+	 color: #75A8EB;
+	 font-family: "Smooch Sans", sans-serif;
+	 font-size: 1.5rem;
+	 font-weight: 400;
+	 font-style: italic;
+}
+
+
+/* COURSE CURRICULUM INFO */
+#course-curriculum-section {
+	 margin: 100px auto 180px auto;
+	 width: 90%;
+}
+
+#course-curriculum-section h2 {
+	 text-align: center;
+}
+
+#curriculum-table {
+	 margin-left: auto;
+	 margin-right: auto;
+	 width: 70%;
+	 padding: 20px;
+	 border-collapse: collapse;
+	 border-radius: 10px;
+	 box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+@media only screen and (max-width: 1000px) {
+	 #curriculum-table {
+		 width: 90%;
+	 }
+}
+
+th, td {
+	 padding: 15px;
+}
+
+#curriculum-table .theader {
+	 background-color: #00072D;
+	 color: #f5f5f5;
+	 text-align: center;
+	 font-family: "Smooch Sans", sans-serif;
+	 font-size: 20px;
+}
+
+tr:not(.theader) {
+	 background: linear-gradient(to bottom, #00072D 60%, #1e213e);
+	 color: #f5f5f5;
+	 font-family: "Share Tech", sans-serif;
+}
+
+tr:not(.theader):hover {
+	background: #4A7EC2;
+	color: #051650;
+}
+
+.lesson-topic {
+	 text-align: left;
+}
+
+.lesson-duration {
+	 text-align: center;
+	 padding-right: 30px;
+}
+
+.lesson-number {
+	 text-align: center;
+}
+
+
+/* FORM */
+#join-form {
+	 margin-right: auto;
+	 margin-left: auto;
+	 width: 90%;
+}
+
+#join-form h2 {
+	 text-align: center;
+}
+
+form {
+	 background-image: linear-gradient(to bottom, #00072D 20%, #1e213e);
+	 border-radius: 10px;
+	 box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+	 margin-left: auto;
+	 margin-right: auto;
+	 width: 70%;
+	 padding: 50px 20px 40px 20px;
+	 color: #f5f5f5;
+	 font-family: "Quantico", sans-serif;
+}
+
+.form-input {
+	 display: block;
+	 margin-bottom: 20px;
+}
+
+.input-text {
+	 width: 90%;
+	 margin-left: 10px;
+	 border: 2px solid #75A8EB;
+	 padding: 8px;
+	 border-radius: 6px;
+	 color: #00072d;
+}
+
+.input-text:focus {
+	 border:2px solid #75A8EB;
+	 border-radius: 6px;
+	 color: #75A8EB;
+	 outline: 2px solid #0a2472;
+	 background-color: #123499;
+}
+
+.input-text:focus::placeholder {
+	 color: #123499;
+}
+
+.what-level p, .choose-plan p {
+	 text-align: center;
+	 margin-bottom: 25px;
+	 margin-top: 20px;
+}
+
+.what-level {
+	 margin-top: 90px;
+}
+
+.choose-plan {
+	 margin-top: 70px;
+}
+
+.radio-button-bundle {
+	 display: flex;
+	 flex-wrap: wrap;
+	 justify-content: center;
+	 text-align: center;
+	 gap: 3em;
+	 margin: auto 2em;
+}
+
+.radio-button-description {
+	 color: #75A8EB;
+	 font-family: "Quantico", sans-serif;
+	 font-size: 11px;
+	 text-align: left;
+	 margin: 1em;
+	 padding: 1em;
+	 width: 160px;
+	 letter-spacing: 1.5px;
+	 margin-left: auto;
+	 margin-right: auto;
+}
+
+
+.radio-input { 
+     cursor: pointer;
+}
+
+.price {
+	 font-size: 25px;
+}
+
+.submit-section {
+	 margin-top: 60px;
+}
+
+form button {
+	 margin-left: auto;
+	 margin-right: auto;
+	 width: 80%;
+	 text-align: center;
+	 display: block;
+	 padding: 10px;
+	 font-family: "Quantico", sans-serif;
+	 font-size: 18px;
+	 letter-spacing: 3px;
+	 border-radius: 10px;
+	 box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+	 border: none;
+	 background-color: #f5f5f5;
+}
+
+form button:hover {
+	 background-color: #0a2472;
+	 color: #f5f5f5;
+	 cursor: pointer;
+}
+
+.submit-info {
+	 color: #75A8EB;
+	 font-family: "Quantico", sans-serif;
+	 font-size: 10px;
+	 letter-spacing: 2px;
+	 font-weight: 400;
+	 margin-left: auto;
+	 margin-right: auto;
+	 margin-bottom: 1em;
+	 width: 60%;
+	 text-align: center;
+}
+@media only screen and (max-width: 900px) {
+	 .submit-info {
+		 width: 80%;
+	 }
+}
+
+.i-agree {
+	 text-align: center;
+	 font-size: 12px;
+	 width: 60%;
+	 margin-left: auto;
+	 margin-right: auto;
+	 margin-top: 10px;
+}
+
+@media only screen and (max-width: 425px) {
+	 .i-agree, .submit-info {
+		 font-size: 8px;
+		 width: 100%;
+	 }
+}
+
+@media only screen and (max-width: 1000px) {
+	 form {
+		 width: 95%;
+		 padding: 1.5em;
+	 }
+}
+
+/* FOOTER */
+
+footer p {
+	 color: #f5f5f5;
+	 font-family: "Quantico", sans-serif;
+	 text-align: center;
+	 margin-top: 100px;
+	 font-size: 0.7em;
+	 margin-bottom: 1em;
+}
+
+@media only screen and (max-width: 425px) {
+	 footer p {
+		 font-size: 0.5em;
+	 }
+}
+
+
+
+/* COLORS */
+#00072d - Dark Blue
+#051650
+#0a2472
+#123499
+#f5f5f5 - White
+/* COLORS */
+
+#4A7EC2 #051650
